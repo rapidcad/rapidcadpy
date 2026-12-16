@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<VTKFile type="UnstructuredGrid" version="0.1" byte_order="LittleEndian" header_type="UInt32" compressor="vtkZLibDataCompressor">
+  <UnstructuredGrid>
+    <Piece NumberOfPoints="60" NumberOfCells="173">
+      <PointData Scalars="node_type">
+        <DataArray type="Int32" Name="node_type" format="binary" RangeMin="0" RangeMax="3">
+          AQAAAACAAADwAAAAGgAAAA==eJxjZmBgYKYDZiSAyQX49KLLgdwBAD70AFw=
+        </DataArray>
+        <DataArray type="Int32" Name="constraint_constraint" format="binary" RangeMin="0" RangeMax="1">
+          AQAAAACAAADwAAAAFwAAAA==eJxjZIAARhIxqYDa5iGbS4ocAA/MABg=
+        </DataArray>
+        <DataArray type="Float32" Name="pressure_pressure_outward" format="binary" RangeMin="0" RangeMax="5">
+          AQAAAACAAADwAAAAEwAAAA==eJxjYFjgwEAXPBjAAgcAseAXoQ==
+        </DataArray>
+      </PointData>
+      <CellData>
+      </CellData>
+      <Points>
+        <DataArray type="Float32" Name="Points" NumberOfComponents="3" format="binary" RangeMin="0.06824706242051733" RangeMax="0.5190916818326096">
+          AQAAAACAAADQAgAABAIAAA==eJxF0F9Ik1EYx/EtuogsKWgZ5QYvaTkJIZQo8nlcRGWNRaRhu0gXrJlgfwhKELyoyTSXWkY0dIiFGbk1REL8d56GeSE2IgQrhYbhH2RioG2GUtCeA4feq88LL7/3e45OpyvQ/X+kcTIVtbEVFCeykN/LDd0YLn4v/ck/Ad88G9KrJUZ65f8lXZMv6HRFUPrQ93UKT0eBXdwUJ0tZGrG9fSHaSB+SztqxJJbN69Ijjp3YdS8hbVvrR9PfHunp+VWM9WrSqofbVA9b9bBVD1v1sFUPW/WwVQ9b9bBVD1v1sFUP25zShnOXi+QZ27ecReuRcnn2gPOpMB50S5/0P6CHj2/Lb1K0Y+SL2ORZvjZ+gUq3Rzpnmw8HchNC3k+dF27sdx9n8/58cp//pfbZap/N+4+S+2y1z1b7bLXPbkjuu5L77NCf3djeY6Fg7gBsfzuEsa5mYTg8DJGKcex8sYlu6q/COYeVLixWo62lHn46DVSXd1FU9dZD9+wbyBN9FI43QUf/NdRbgKY2W+GMq0VkXF+B2k4PHJidyc+M7aJoUSlc0uy4NdFKtwpfgskXwEX7fRqr+QDx7DYR8rrod8NzGMwM4lF9NkWfBMC8J4jeifNkzNCgZGQSny1Fhu+0OsD0rhBj9iti4XMH4GijCN19Tc2pTtg38xH3FpyiH8u18A+UIymz
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              0.068247062421
+            </Value>
+            <Value index="1">
+              0.51909168183
+            </Value>
+          </InformationKey>
+        </DataArray>
+      </Points>
+      <Cells>
+        <DataArray type="Int64" Name="connectivity" format="binary" RangeMin="0" RangeMax="59">
+          AQAAAACAAACgFQAAZwMAAA==eJyF2Nl2lUUQhmEnHFEUwyQRdlQIgWhi0EDg/u/LA+s5edeqlf/kW7ura66urt5Hn/z/PRh8Ofhs8JfBk8HfB39b6NZvBr8e/GbwKPK39Qehf5t1+04HXw2eDb4ePB78dfDv2Ov7bPCHQX7RIy7/Dn6InPrNDn7R/9fgi8FPw8+PN6E/ybp91U+vPN0dvBz8Z/Bt6I9DfxI6/nfZ17jRe29Q/n8eFIejrPv9IvvIl4+n0cO+Q+xjr/pQDxeD/D8fvB78GDlfDN4Z/HHw+Jb1nwbFcdPzefj5xU/yv4zc46y3zv+8hW+jW78/6Lw9HHQO1L9Pnb4fVA/8E0d+8u/5oPxcDcofueSpc3r465w6X85Fz3P5N7vEyUcOPvLET7zEj12bXHnW174bfDR4sezXv/5Y+PE9D10e5e3hQn+WfX6TJz/iu/GpE+cT/2Hw8pZ18tWPfiIO4kq+fuTcfsw+cRQ3ctT9/dDlUZ7Zp7+ro41PH2tfU58vQ+89Y5/8iJP8ijO95KsPdtTv0uufuN+E3r57kvXW6UnW25fYwb/WGf/w8a/89PHvLPTGp/RD7OW3OpQP9wh+52CbG9jVe9s98D70V6G/WejX2Uf/dk5K7/3i/NDjHDk/nT/Y3fnk+9A7P6A7n4es957c4sM+ccBPHn56qr/3e+dF+W+fO1voW9zY1/kDn3O81U3nQfVobqHP3HYaOr5HoXf+aTzbP8XtPOv2bXO3ONG/2XkYVE/yTl/n1tqJv/c6ec2/fPGDvfRs+b/Mun1bXyCXfa3L69DZ3/n+cX43b4fQO2duftvX+Ut98KPvk+ap74fa1/fZ6+yr/ewW796L7PIO69xELnu+GtzeIfg3P9jHntYfuX3nsbt+t856v7mXOieI423+93ybf8w57sPey+qcXnZsc8lV1s8Wevtzz3f7a/UfZ1/v/fbH9glx3ezs/NM+sr2bxHHLe9/5nTs635nH5W/r2+L6IfTWRef8TZ5vy5P+sPVB3zYHOH/mZHFyDn3ygO8Q7H14E3r/Nzlf6D1/jb+4XWT9dKG3f74Nvf+btQ7US/Mqj1vf5McWF3ra3/A3r72/1Gffb51D2E9O+b2PtzrY/lcQb/14mwPJU0/9/4j/7G9+mr/61/7b87W9W66y3ncbeuPRd85/G/pdqw==
+        </DataArray>
+        <DataArray type="Int64" Name="offsets" format="binary" RangeMin="4" RangeMax="692">
+          AQAAAACAAABoBQAAIwEAAA==eJwtxRFwAgAAAMC2C4IgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCIIgCAaDIAiCIAiCIAiCQTAYDPqXDwbeQg474qhjjjvhpFNOO+Osc8674KJLLrviqmuuu+GmW26746577nvgoUcee+KpZ5574aVXXnvjrb/87Z33Pvjok8+++Oqb73746R+//Os/Bz7eBR1y2BFHHXPcCSedctoZZ51z3gUXXXLZFVddc90NN91y2x133XPfAw898tgTTz3z3AsvvfLaG2/95W/vvPfBR5989sVX33z3w0//+OVf/znw+S7okMOOOOqY40446ZTTzjjrnPMuuOiSy6646prrbrjpltvuuOue+x546JHHnnjqmedeeOmV1954638UP0/J
+        </DataArray>
+        <DataArray type="UInt8" Name="types" format="binary" RangeMin="10" RangeMax="10">
+          AQAAAACAAACtAAAADAAAAA==eJzj4hpCAABMuQbD
+        </DataArray>
+      </Cells>
+    </Piece>
+  </UnstructuredGrid>
+</VTKFile>

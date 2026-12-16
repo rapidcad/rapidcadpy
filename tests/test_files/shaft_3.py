@@ -1,108 +1,151 @@
-from rapidcadpy import InventorApp
+from rapidcadpy import OpenCascadeOcpApp
 
 # Initialize Inventor application
-app = InventorApp()
+app = OpenCascadeOcpApp(silent_geometry_failures=True)
 app.new_document()
 
 # Sketch 1
 wp1 = app.work_plane("XY")
 
-wp1.move_to(0.0, 0.0).line_to(0.0, 2.5).line_to(2.265, 2.5).line_to(
-    2.265, 3.15
-).line_to(4.065, 3.15).line_to(4.065, 2.5).line_to(6.33, 2.5).line_to(
-    6.33, 2.1
+wp1.move_to(0.00, 0.00).line_to(0.00, 2.00).line_to(7.60, 2.00).line_to(
+    7.60, 2.30
+).line_to(7.76, 2.30).line_to(7.76, 2.15).line_to(8.15, 2.15).line_to(
+    8.15, 1.80
 ).line_to(
-    7.93, 2.1
+    43.89, 1.80
 ).line_to(
-    7.93, 1.3
+    43.89, 1.60
 ).line_to(
-    14.13, 1.3
+    44.50, 1.60
 ).line_to(
-    14.13, 0.0
+    44.50, 0.00
 ).line_to(
-    0.0, 0.0
+    0.00, 0.00
 )
 
-# Revolve feature 1
-shape1 = wp1.revolve(6.283185307179586, "X", "NewBodyFeatureOperation")
+# Revolve: Revolution1
+wp1.revolve(angle=6.28, axis="X", operation="NewBodyFeatureOperation")
+
+# Chamfer: Chamfer1
+wp1.chamfer(x=0.00, radius=2.00, angle=2.35, distance=0.10)
 
 # Sketch 2
 wp2 = app.work_plane("XY")
 
-wp2.move_to(0.45, 2.35).line_to(0.665, 2.35).line_to(0.665, 2.5).line_to(
-    0.45, 2.5
-).line_to(0.45, 2.35)
+wp2.move_to(7.60, 2.15).line_to(7.76, 2.15).line_to(7.76, 2.30).line_to(
+    7.60, 2.30
+).line_to(7.60, 2.15)
 
-# Revolve feature 2
-shape2 = wp2.revolve(6.283185307179586, "X", "Cut")
+# Revolve: Revolution2
+wp2.revolve(angle=6.28, axis="X", operation="Cut")
 
 # Sketch 3
 wp3 = app.work_plane("XY")
 
-wp3.move_to(2.265, 2.7).line_to(2.285, 2.625359)
-wp3.move_to(2.126962, 2.47).line_to(2.015, 2.5).line_to(2.015, 2.7).line_to(2.265, 2.7)
-wp3.move_to(2.126962, 2.47).three_point_arc((2.260525, 2.492195), (2.285, 2.625359))
+wp3.move_to(7.60, 2.00).line_to(7.76, 2.00).three_point_arc(
+    p1=(7.76, 2.03), p2=(7.60, 2.00)
+)
 
-# Revolve feature 3
-shape3 = wp3.revolve(6.283185307179586, "X", "Cut")
+# Extrude: Extrusion1
+wp3.extrude(distance=-0.20, operation="Cut")
 
 # Sketch 4
 wp4 = app.work_plane("XY")
 
-wp4.move_to(0.0, 0.0).line_to(0.0, 0.8).line_to(0.155885, 0.53).line_to(
-    0.640859, 0.25
-).line_to(1.055662, 0.25).line_to(1.2, 0.0).line_to(0.0, 0.0)
+wp4.move_to(8.15, 2.15).line_to(8.07, 2.05).line_to(8.07, 2.15).line_to(
+    8.15, 2.15
+).line_to(8.15, 2.15)
 
-# Revolve feature 4
-shape4 = wp4.revolve(6.283185307179586, "X", "Cut")
+# Revolve: Revolution3
+wp4.revolve(angle=6.28, axis="X", operation="Cut")
+
+# Chamfer: Chamfer2
+wp1.chamfer(x=7.76, radius=2.30, angle=2.35, distance=0.10)
 
 # Sketch 5
-wp5 = app.work_plane("XY")
+wp5 = app.work_plane("XY", offset=2.00)
 
-wp5.move_to(5.88, 2.35).line_to(5.665, 2.35).line_to(5.665, 2.5).line_to(
-    5.88, 2.5
-).line_to(5.88, 2.35)
+wp5.move_to(7.60, -0.75).line_to(7.96, -0.75).three_point_arc(
+    p1=(8.06, 0.00), p2=(7.96, 0.75)
+).line_to(7.60, 0.75).three_point_arc(p1=(7.49, 0.00), p2=(7.60, -0.75))
 
-# Revolve feature 5
-shape5 = wp5.revolve(6.283185307179586, "X", "Cut")
+# Extrude: Extrusion2
+wp5.extrude(distance=-1.00, operation="Cut")
 
 # Sketch 6
 wp6 = app.work_plane("XY")
 
-wp6.move_to(4.065, 2.7).line_to(4.045, 2.625359).three_point_arc(
-    (4.069475, 2.492195), (4.203038, 2.47)
-).line_to(4.315, 2.5).line_to(4.315, 2.7).line_to(4.065, 2.7)
+wp6.move_to(8.15, 1.80).line_to(8.05, 1.70).line_to(8.05, 1.80).line_to(
+    8.15, 1.80
+).line_to(8.15, 1.80)
 
-# Revolve feature 6
-shape6 = wp6.revolve(6.283185307179586, "X", "Cut")
+# Revolve: Revolution4
+wp6.revolve(angle=6.28, axis="X", operation="Cut")
+
+# Chamfer: Chamfer3
+wp1.chamfer(x=44.50, radius=1.60, angle=2.35, distance=0.10)
 
 # Sketch 7
 wp7 = app.work_plane("XY")
 
-wp7.move_to(6.33, 2.3).line_to(6.31, 2.225359).three_point_arc(
-    (6.334475, 2.092195), (6.468038, 2.07)
-).line_to(6.58, 2.1).line_to(6.58, 2.3).line_to(6.33, 2.3)
+wp7.move_to(43.89, 1.70).line_to(43.76, 1.70).line_to(43.76, 1.60).line_to(
+    43.89, 1.60
+).line_to(43.89, 1.70)
 
-# Revolve feature 7
-shape7 = wp7.revolve(6.283185307179586, "X", "Cut")
+# Revolve: Revolution5
+wp7.revolve(angle=6.28, axis="X", operation="Cut")
 
 # Sketch 8
-wp8 = app.work_plane("XY", offset=1.3)
+wp8 = app.work_plane("XY")
 
-wp8.move_to(8.53, 0.0).line_to(13.53, 0.0)
-wp8.move_to(8.93, -0.4).line_to(13.13, -0.4).three_point_arc(
-    (13.53, 0.0), (13.13, 0.4)
-).line_to(8.93, 0.4).three_point_arc((8.53, 0.0), (8.93, -0.4))
+wp8.move_to(44.50, 1.60).line_to(44.41, 1.50).line_to(44.41, 1.60).line_to(
+    44.50, 1.60
+).line_to(44.50, 1.60)
 
-# Extrude feature 8
-shape8 = wp8.extrude(-0.4, "Cut", symmetric=False)
+# Revolve: Revolution6
+wp8.revolve(angle=6.28, axis="X", operation="Cut")
 
 # Sketch 9
 wp9 = app.work_plane("XY")
 
-wp9.move_to(7.93, 1.5).line_to(7.91, 1.425359).three_point_arc(
-    (7.934475, 1.292195), (8.068038, 1.27)
-).line_to(8.18, 1.3).line_to(8.18, 1.5).line_to(7.93, 1.5)
+wp9.move_to(0.00, 1.80).line_to(0.00, 1.60).line_to(0.00, 1.80).line_to(
+    0.00, 1.80
+).line_to(0.00, 1.60)
 
-# Revolve feature 9
-shape9 = wp9.revolve(6.283185307179586, "X", "Cut")
+# Revolve: Revolution7
+wp9.revolve(angle=6.28, axis="X", operation="Cut")
+
+# Sketch 10
+wp10 = app.work_plane("XY")
+
+wp10.move_to(44.50, 1.60).line_to(44.57, 1.60).line_to(44.57, 1.60).line_to(
+    44.50, 1.60
+).line_to(44.50, 1.60)
+
+# Revolve: Revolution8
+wp10.revolve(angle=6.28, axis="X", operation="Cut")
+
+# Chamfer: Chamfer4
+wp1.chamfer(x=43.89, radius=1.80, angle=2.35, distance=0.10)
+
+# Sketch 11
+wp11 = app.work_plane("XY", offset=2.00)
+
+wp11.move_to(43.89, -0.75).line_to(44.19, -0.75).three_point_arc(
+    p1=(44.29, 0.00), p2=(44.19, 0.75)
+).line_to(43.89, 0.75).three_point_arc(p1=(43.79, 0.00), p2=(43.89, -0.75))
+
+# Extrude: Extrusion3
+wp11.extrude(distance=-1.00, operation="Cut")
+
+# Sketch 12
+wp12 = app.work_plane("XY")
+
+wp12.move_to(44.50, 1.60).line_to(44.41, 1.70).line_to(44.41, 1.60).line_to(
+    44.50, 1.60
+).line_to(44.50, 1.60)
+
+# Revolve: Revolution9
+wp12.revolve(angle=6.28, axis="X", operation="Cut")
+
+app.to_stl("shaft_3_silent_fail.stl")

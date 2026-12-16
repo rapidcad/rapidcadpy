@@ -332,6 +332,17 @@ class OccShape(Shape):
 
         return self
 
+    def intersect(self, other: "OccShape") -> "OccShape":
+        """Boolean intersection (keeps the common volume). Modifies in-place."""
+        from OCP.BRepAlgoAPI import BRepAlgoAPI_Common
+
+        result = BRepAlgoAPI_Common(self.obj, other.obj)
+        result.Build()
+        if not result.IsDone():
+            raise RuntimeError("Intersect operation failed.")
+        self.obj = result.Shape()
+        return self
+
     def translate(self, x: float = 0.0, y: float = 0.0, z: float = 0.0) -> "OccShape":
         """
         Translate (move) the shape by the given offsets.

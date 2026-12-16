@@ -68,3 +68,9 @@ summary.csv
 !package.json
 !tsconfig.json
 !.vscode/*.json
+experiments/*.md
+=0.46.1
+tmp*.py
+.env
+.claude/
+.codegraph/

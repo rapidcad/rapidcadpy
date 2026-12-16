@@ -19,6 +19,16 @@ class MaterialProperties:
     yield_strength: Optional[float] = None  # MPa
     ultimate_strength: Optional[float] = None  # MPa
 
+    @property
+    def youngs_modulus(self) -> float:
+        """Young's modulus (MPa)"""
+        return self.E
+
+    @property
+    def poisson_ratio(self) -> float:
+        """Poisson's ratio"""
+        return self.nu
+
     def to_torchfem(self):
         """Convert to torch-fem material format"""
         try:

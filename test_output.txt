@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/rapidcadpy/tests/test_files/shaft_3.py", line 1, in <module>
+    from rapidcadpy import OpenCascadeOcpApp
+  File "/home/ubuntu/rapidcadpy/rapidcadpy/__init__.py", line 12, in <module>
+    from .app import App
+  File "/home/ubuntu/rapidcadpy/rapidcadpy/app.py", line 4, in <module>
+    from .fea.results import FEAResults
+  File "/home/ubuntu/rapidcadpy/rapidcadpy/fea/__init__.py", line 9, in <module>
+    from .kernels.base import FEAKernel, FEAAnalyzer
+  File "/home/ubuntu/rapidcadpy/rapidcadpy/fea/kernels/base.py", line 12, in <module>
+    import pyvista as pv
+ModuleNotFoundError: No module named 'pyvista'

@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<VTKFile type="UnstructuredGrid" version="0.1" byte_order="LittleEndian" header_type="UInt32" compressor="vtkZLibDataCompressor">
+  <UnstructuredGrid>
+    <Piece NumberOfPoints="140" NumberOfCells="301">
+      <PointData Scalars="node_type">
+        <DataArray type="Int32" Name="node_type" format="binary" RangeMin="2" RangeMax="2">
+          AQAAAACAAAAwAgAAEgAAAA==eJxjYmBgYBrFo5hIDAA2rwEZ
+        </DataArray>
+        <DataArray type="Int32" Name="constraint_constraint" format="binary" RangeMin="1" RangeMax="1">
+          AQAAAACAAAAwAgAAEgAAAA==eJxjZGBgYBzFo5hIDACcaACN
+        </DataArray>
+        <DataArray type="Float32" Name="load_load_-z" format="binary" RangeMin="1000" RangeMax="1000">
+          AQAAAACAAAAwAgAAEgAAAA==eJxjYKhyYRjFo5hIDACJX2fp
+        </DataArray>
+      </PointData>
+      <CellData>
+      </CellData>
+      <Points>
+        <DataArray type="Float32" Name="Points" NumberOfComponents="3" format="binary" RangeMin="0.10000000149011612" RangeMax="1.4150971698348158">
+          AQAAAACAAACQBgAAxAMAAA==eJxd031Q03UcB/DJoM7EHFDJw2GBoiciaOAjfb+fAUqO0eIheXBsbkwEFrg1erDIGEKdqKF5cIhyankRFqwaIj3ANk4PXYyws7NdB3qXnPkQPoCeKddR+6zfR+v3z1577/P9fH/f3+8zkcgMIrq8HnSls0GXi/3feDlqI//53uvJBT+y3v6osQZ7/teeXy/GVtBepbs15I1HUsl9+ihy+4OrXPDQ6Q/JMSnR5IKuCjqL8byKHBUmJZdlhpMvtF3igj//4RB5QVsqWZ5rZeIiGZ43tyGbydVfopPzrWyGWoZnrzXJWGW2lZ7DoizTv+cViV4+piVn3k0jGyJiyJ3vi8ga53Gb4EJxBbkpNYrs6S/s5ekvOE4nJ48FxJGlF/3I+sRum2D16Fayp7/nM6A9mwnvq90yTr6/PY8LLi9tJ+e4xfR+K6ctJwe9nUfuMBrIAzPTmDADr2+4TN50NJkL3ny0kfzO7Ulyl288zc9HuvXkXe4t8HD2zFD0l7pXmLdn9vrZBFtSTOTAMRv5ZnAQzeefs6TkfY0q8sJfjOSBAV2vsJd/1nSbYHGFkdxQY3/o0afp3n5UJJHr3ywgSyeN6Ds7skDpa8f+yjPxcD1kEh1cMBPMK+ZgT73hFB/kvujR0nd5+bgNa3xU55iP+xq6Oi6JZTi997b35CE2LinD/qEdPWxFiQJ9s9LJtrdYsGbqAHBlQBHmQZ8Ew6q+PPT+5HL41KcBe/ruKoaVIQlYr/LPhz7XFfSsr5SgmpiP9dV/FMOab/Xogs9C+YmFNbg2fO2LcOA9HebLNBaWp1Hg2hKDg8/VvoJ51lsaWDLShPlIjxbqOtIxl/78PDTdaMF8orOBl5gM6DdyVsJZeyLWHBPLeI02Fs2m3eJrtRHoq7XpcPa1l7C+ZnYC/6ZqJ3pPfwws73kca3aaqnhA8wjm1ual/NaOCHSr4wb/Pv9rtNquAEdzN87VUFgXn1cfiPNTn3OfZc7x5iEH69hh9wzMu+2t7LHjZTgzFzon2IKIbLRsTMIjp6LR0c7zbK6lA+ut0jbeP9tbs23ZOggezUfnGvXw68evon+7tgFcPx3B+t/Zenjy3iR66qASDn8QizWhjU/A5eHVmH83WMj9Y66jh5JOsMWtheglZyTw3J0MrHf262BxWALm5k1lEL56H55la1AJ3JV5a77Qb+QZT/VjPl6n4CmXSjF/4Z6bt2x2eJ+D3Mn9JM9inpq2CqYvkmM+zzgf4ofDMB8+Fw2Jt73/O8n+Yv7AXO19VtsCeZUhEv03hyc7zA==
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              0.10000000149
+            </Value>
+            <Value index="1">
+              1.4150971698
+            </Value>
+          </InformationKey>
+        </DataArray>
+      </Points>
+      <Cells>
+        <DataArray type="Int64" Name="connectivity" format="binary" RangeMin="0" RangeMax="139">
+          AQAAAACAAACgJQAAvAYAAA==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
+        </DataArray>
+        <DataArray type="Int64" Name="offsets" format="binary" RangeMin="4" RangeMax="1204">
+          AQAAAACAAABoCQAAxwEAAA==eJwtxRGAGgAAAMC2BUEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEEQBEHw8BAEQRAEDw9BEARBMOhOLhj4CDnsiKOOOe6Ek0457YyzzjnvgosuueyKq6657oabbrntjrvuue+Bhx557ImnnnnuhZdeee2Nt9557y9/++CjTz774qt//Oub73746ZffDvz5FHTIYUccdcxxJ5x0ymlnnHXOeRdcdMllV1x1zXU33HTLbXfcdc99Dzz0yGNPPPXMcy+89Mprb7z1znt/+dsHH33y2Rdf/eNf33z3w0+//Hbg76egQw474qhjjjvhpFNOO+Osc8674KJLLrviqmuuu+GmW26746577nvgoUcee+KpZ5574aVXXnvjrXfe+8vfPvjok8+++Oof//rmux9++uW3A/8+BR1y2BFHHXPcCSedctoZZ51z3gUXXXLZFVddc90NN91y2x133XPfAw898tgTTz3z3AsvvfLaG2+9895f/vbBR5989sVX//jXN9/98NMvvx0IyiGHHXHUMcedcNIpp51x1jnnXXDRJZddcdU1191w0y233XHXPfc98NAjjz3x1DPPvfDSK6+98db/Ab2+kGU=
+        </DataArray>
+        <DataArray type="UInt8" Name="types" format="binary" RangeMin="10" RangeMax="10">
+          AQAAAACAAAAtAQAADQAAAA==eJzj4hoFRAMA8PULww==
+        </DataArray>
+      </Cells>
+    </Piece>
+  </UnstructuredGrid>
+</VTKFile>

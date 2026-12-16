@@ -27,6 +27,8 @@ from pathlib import Path
 from typing import Any, Dict, List, Literal, Optional, Tuple, Union
 import sys
 
+from rapidcadpy.fea.kernels.base import FEAAnalyzer
+
 # Add parent directory to sys.path to handle both module and script execution
 _current_file = Path(__file__).resolve()
 _parent_dir = _current_file.parent.parent
@@ -42,7 +44,7 @@ from rapidcadpy.fea.boundary_conditions import (
     FixedConstraint,
     CylindricalConstraint,
 )
-from rapidcadpy.fea.materials import Material
+from rapidcadpy.fea.materials import Material, MaterialProperties
 
 logger = logging.getLogger(__name__)
 
@@ -591,7 +593,6 @@ class MaterialDefinition:
         This finds the best matching material in the Material library
         by comparing Young's Modulus (E).
         """
-        from ..rapidcadpy.fea.materials import MaterialProperties
 
         E = self.elastic_modulus_mpa
 
@@ -1062,7 +1063,6 @@ class LoadCase:
         return 7.85  # Default steel density
 
     def get_fea_analyzer(self, mesher: str = "netgen"):
-        from ..rapidcadpy.fea.kernels.base import FEAAnalyzer
 
         # Get constraints from load case
         constraints = self.get_constraints()

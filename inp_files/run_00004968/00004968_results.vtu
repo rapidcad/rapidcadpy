@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<VTKFile type="UnstructuredGrid" version="0.1" byte_order="LittleEndian" header_type="UInt32" compressor="vtkZLibDataCompressor">
+  <UnstructuredGrid>
+    <Piece NumberOfPoints="24" NumberOfCells="36">
+      <PointData Scalars="displacement">
+        <DataArray type="Float64" Name="displacement" NumberOfComponents="3" format="binary" RangeMin="0" RangeMax="0.3501028262686778">
+          AQAAAACAAABAAgAAogEAAA==eJxTEPes3Po1zf6Szo34m5WR+10kVyVp/b26P8B80p/8Qwb779zm2S0xo36/h9Hq8h2y1/b3bvA9n/Bj7v63Zr9dGTuL94cwfrepv3V1f0P8if65MQv2V2lxpG+damf/5Y5TuFLAtf0MNAZrF9hxWt6VsRewKJ2ULRS6X3jehdf+j67uZ9v+feHO1xn7H0WIb7/IULf/k5OVTcvHq/v3Lrm24Arz7P0LWhok70cW79csM+H7uvvqfsVPPnKsdnP367RPj3xyxd1+ZpPpuWXKtHf/j6CKC292Ld+/VFhrS3NN2P7MIkO2a4VH9n81DijZsXHF/mNfvKqmKGbav54w+yFbzZH9h2/fO8nUONN+z87zMbnPavY3FbtN+cZ2dP9cuVNsHRZz7M086wsX3kzaX3a058M3BaA53NJcLl+W7K9r8tn4kUFyf9UhIX6N2Yf2X30vO+G+2bL9Ubuaco9MzrXX/nkjdsGSQ/vXbBa4XKIz1f6lKfe7Z7rl+xdHr3/p6Hh4v/OMiQaHTk23T7D4YafDlrr/kS37NOWUQ/sBUdrKGA==
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              0
+            </Value>
+            <Value index="1">
+              0.35010282627
+            </Value>
+          </InformationKey>
+        </DataArray>
+        <DataArray type="Float64" Name="displacement_magnitude" format="binary" RangeMin="0" RangeMax="0.3501028262686778">
+          AQAAAACAAADAAAAAkAAAAA==eJzbsu+CWObfq/Z3Njo9UZS/Zr/W/+DZ3vdX7Xe/dF4vmnHNnoEA2Br+TTnq0VV7kdqmnyyfr9qbeCaLOZ29au+a5Vn/0Yyw/gXCG1hfex61X651wvVt6lH7R+96ricB+dweTxZwFRyxPyq2Z1pEyGF7ZSdzfq/Sw/auutnz+YsP2/OvKK7jWnTIHgAruT4b
+        </DataArray>
+        <DataArray type="Float64" Name="stress" NumberOfComponents="6" format="binary" RangeMin="6332.376282158831" RangeMax="29839.742977173682">
+          AQAAAACAAACABAAAhAMAAA==eJw9VHtMjWEYp6VyLwwZaRqLE5tLqq14CpVLJ9UW5aCOSK0ouihJjTRFoYtOLumc6tRqx6GjYuLpHBEdVAfhM3OGNbcZTZYWvvd5zfvPu+/7nvd9frfnM/xwlhU+PwsHp2j8Iutrcam4GpfcR6vsklX546bBEXxQucYqCkewlVUCv58c+DAvJxK8xvSqtNE63CUu38Pd+OLRz5C3YXKEyZEGU6cUPwe1OIwqroPgFoecTxdLoFyhUNhvrUK2K6raUSq33ewRF459Q3Xfeob2oaxQ/8N5+SU8/SVjpWtpNiSyBhVN1DfL34RPxbaLRyTh6vy4viFzGvaqErzGvFKjWJXQuk5NuPdLWzj+k48xuWi6ZeirVHzaFysZ2CQBhnNXYTFo/MzpUxxr6F6ob+T1lzsIb47THtw+v9P23hxfYLCD3MrhodFo3ODSRHX9z27TuTdFPbjB7bh3RHsYJDbkC7sdQ5Hq9qiIn735CterqpW/l/Xg1Qtf1XfNKZyXczDOZ4RLy9FfhKM5ouL4IjRUb8x9jK8tRufN/uSN6z9aLrPLDMHZIhz3ISUMiHb5XK4Edt51xTWu57AJDSbJTnu5CxD+lI2c57NSzmNCNT0Xv9VyfNbdKKpp06DzQ5uGmeFRh5KQyS8bKOK44lTAYFmrtITHpbkLA/oLQpLeeeBcFozkDF63RcHvC69HsUvL66/cL/jYiWN95yZbzLCCfzvnVakG5pfXnTryL8+pifJT09CJN9aOs5AYgjFzlnv06tH+lEezXM33GRrqE5bYTPdjoBHF9Og6PDPgbvyyrGYbKeWn1qBE4q2v4Lr8UaKB8q3DvdmW7YVB6//vhP9MEUpyp7545HMMWZtfD9o436sCpjGBomKgdJUYuNx4JN8qy1BEmTvVL5Huvx7axvPgLuA2IiDj/S12IPNJ73mUPw8kkM/S5W10bnCRgOWp55VOHzyg5twdR216OFBeJuWBriPlVsWpDKS5SeX1aRECRrzvmiOsPQzVUnHCGjcB+RV2BmgO9LXk301PA/fD9BK/9wTIbTcGIpMzZqIz8U3uVtIcKtLLOO4gPc9/toBOwmBmrDGaf7cL4bl0LQP2fam2luZjZ6aB9DmxQED2e4hrjoGRAUfHB1asxCoRRu+Xf7pfK6E8OBg5fo/TL3HCQnECrA/Am/N21a3dnuDb1D/85FsB/gUnhD8g
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              6332.3762822
+            </Value>
+            <Value index="1">
+              29839.742977
+            </Value>
+          </InformationKey>
+        </DataArray>
+        <DataArray type="Float64" Name="vonmises" format="binary" RangeMin="3805.6341933169356" RangeMax="24708.651093495493">
+          AQAAAACAAADAAAAAywAAAA==eJwBwAA//xvYakYCVslA5JW3HOii0ECM6fqf4KzGQN+WZtxCVtJAruChpgyux0Ayt9cc61PCQGtL/X1sdMlAQYX48J8IykBx/LzRDYvQQHHxukSMttNAoXDGyW5t0UBy4xEAyBXRQE8NMpJ0vsVAHxgNBOzUxUC8wZpKn8HEQCmH/LREu61Acg2Eqykh2EDi0OzOC+rXQIVjKPzi6NdA24IdWfr810A/7l5C+p7VQCGLX1DFRtdAv7f4EqrQ1UCLPHwC+3vWQOt2Zu4=
+        </DataArray>
+      </PointData>
+      <CellData>
+      </CellData>
+      <Points>
+        <DataArray type="Float64" Name="Points" NumberOfComponents="3" format="binary" RangeMin="0.21252084441767116" RangeMax="0.8617460513503964">
+          AQAAAACAAABAAgAAigAAAA==eJx7sud/v7DaOXsGFPDA/glU/Nn6CTuNNJ7uRxPfj0schzno6vfjUA8TR3fPfhzu2W/H/Orsip+n4Op1lb/OO5V5zx4mDlOPJr4flzgOc9DV78ehHpd79uNwz3708DmfdvV5lnYbRniiidvjUG+Prh7d/fItDTWconMw3I8mbo9DvT26egDpxPl1
+          <InformationKey name="L2_NORM_RANGE" location="vtkDataArray" length="2">
+            <Value index="0">
+              0.21252084442
+            </Value>
+            <Value index="1">
+              0.86174605135
+            </Value>
+          </InformationKey>
+        </DataArray>
+      </Points>
+      <Cells>
+        <DataArray type="Int64" Name="connectivity" format="binary" RangeMin="0" RangeMax="23">
+          AQAAAACAAACABAAAwwAAAA==eJx1kssSgzAMAylNH7QUSqDw/3/ai/bAzsQXzViOLNvpu3O8gtfgJ3gLTsE5+AjexR8NnvwaHKW/qe9XvuAX8UV56i7dOWpwkC7zvqVDvm/4YT78s5dJ+aJ66tzfc9k/vvHDXumDPv19P/byCzIvPhbxvg96s/JFed6h5/uh7/ej6piT8N3QRwfdTfmivO9LoMte2CN73YPM6f/Evz6UJ6rqnuJ9D/dHFx+1wa8Nfled+9N3aPCe03We3/ux/z/bIwZ9
+        </DataArray>
+        <DataArray type="Int64" Name="offsets" format="binary" RangeMin="4" RangeMax="144">
+          AQAAAACAAAAgAQAAXQAAAA==eJwtxRECgwAAAMBBMAiCQTAIgiAYBEEwGAyCIAgGg2AQDIJgEAyCoCcH3ckFp8PZoSNfHPvqxKkz5765cOnKdz/8dO3GrTu//Hbvjwd/PXryz7P/Xrx68w4f3App
+        </DataArray>
+        <DataArray type="UInt8" Name="types" format="binary" RangeMin="10" RangeMax="10">
+          AQAAAACAAAAkAAAACwAAAA==eJzj4iIMABooAWk=
+        </DataArray>
+      </Cells>
+    </Piece>
+  </UnstructuredGrid>
+</VTKFile>

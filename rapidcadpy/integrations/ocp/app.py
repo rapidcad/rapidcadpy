@@ -50,6 +50,26 @@ ISO_METRIC_THREADS: Dict[str, Tuple[float, float]] = {
 
 class OpenCascadeOcpApp(App):
 
+    def work_plane(
+        self,
+        name: str = "XY",
+        offset=None,
+        origin=None,
+        normal=None,
+        **kwargs,
+    ):
+        """Create a workplane by name or by origin+normal (InventorApp-compatible signature)."""
+        from .workplane import OccWorkplane
+
+        if origin is not None and normal is not None:
+            return OccWorkplane.from_origin_normal(app=self, origin=origin, normal=normal)
+        return super().work_plane(name, offset)
+
+    def new_document(self):
+        """Reset app state (InventorApp-compatible)."""
+        self._shapes.clear()
+        self._workplanes.clear()
+
     @property
     def workplane_class(self):
         from .workplane import OccWorkplane
