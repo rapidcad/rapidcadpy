@@ -228,7 +228,11 @@ class TestFromInp:
             # was actually loaded.
             assert any(
                 b[mx] > b[mn]
-                for mn, mx in [("x_min", "x_max"), ("y_min", "y_max"), ("z_min", "z_max")]
+                for mn, mx in [
+                    ("x_min", "x_max"),
+                    ("y_min", "y_max"),
+                    ("z_min", "z_max"),
+                ]
             ), "Bounds are all-zero — *INCLUDE expansion likely failed"
             return
         for key in ("x_min", "x_max", "y_min", "y_max", "z_min", "z_max"):
@@ -319,9 +323,9 @@ class TestFromInp:
     def test_mesh_nodes_shape(self, load_case, get_inp_file):
         expected = get_inp_file["mesh_nodes_shape"]
         if expected is None:
-            assert load_case.mesh_nodes.shape[0] > 0, (
-                "mesh_nodes is empty — *INCLUDE expansion likely failed"
-            )
+            assert (
+                load_case.mesh_nodes.shape[0] > 0
+            ), "mesh_nodes is empty — *INCLUDE expansion likely failed"
             assert load_case.mesh_nodes.shape[1] == 3
             return
         assert load_case.mesh_nodes.shape == expected
@@ -332,9 +336,9 @@ class TestFromInp:
     def test_mesh_elements_shape(self, load_case, get_inp_file):
         expected = get_inp_file["mesh_elements_shape"]
         if expected is None:
-            assert load_case.mesh_elements.shape[0] > 0, (
-                "mesh_elements is empty — *INCLUDE expansion likely failed"
-            )
+            assert (
+                load_case.mesh_elements.shape[0] > 0
+            ), "mesh_elements is empty — *INCLUDE expansion likely failed"
             return
         assert load_case.mesh_elements.shape == expected
 

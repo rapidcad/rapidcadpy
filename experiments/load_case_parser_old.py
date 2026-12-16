@@ -1062,7 +1062,7 @@ class LoadCase:
         return 7.85  # Default steel density
 
     def get_fea_analyzer(self, mesher: str = "netgen"):
-        from ..rapidcadpy.fea.kernels.base import FEAAnalyzer
+        from ..rapidcadpy.fea.fea_analyzer import FEAAnalyzer
 
         # Get constraints from load case
         constraints = self.get_constraints()

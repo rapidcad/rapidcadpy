@@ -109,6 +109,7 @@ mcp = FastMCP(
 # Resources  – each doc page is a resource at  docs://<rel-path>
 # ---------------------------------------------------------------------------
 
+
 @mcp.resource("docs://index")
 def docs_index() -> str:
     """The top-level documentation index."""
@@ -121,6 +122,7 @@ def docs_index() -> str:
 # ---------------------------------------------------------------------------
 # Tools
 # ---------------------------------------------------------------------------
+
 
 @mcp.tool()
 def list_docs() -> list[dict]:
@@ -171,9 +173,8 @@ def get_doc(path: str) -> str:
         candidate = _DOCS_ROOT / path / "index.mdx"
     if not candidate.exists():
         available = [_rel(f) for f in _all_doc_files()]
-        return (
-            f"Doc '{path}' not found.\n\nAvailable paths:\n"
-            + "\n".join(f"  - {p}" for p in available)
+        return f"Doc '{path}' not found.\n\nAvailable paths:\n" + "\n".join(
+            f"  - {p}" for p in available
         )
     return _strip_mdx(candidate.read_text())
 
@@ -203,7 +204,11 @@ def search_docs(query: str, max_results: int = 10) -> list[dict]:
         idx = content.lower().find(query_lower)
         start = max(0, idx - 120)
         end = min(len(content), idx + 120)
-        snippet = ("..." if start > 0 else "") + content[start:end].strip() + ("..." if end < len(content) else "")
+        snippet = (
+            ("..." if start > 0 else "")
+            + content[start:end].strip()
+            + ("..." if end < len(content) else "")
+        )
 
         results.append(
             {
